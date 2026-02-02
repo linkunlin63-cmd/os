@@ -1,0 +1,160 @@
+D:\vs林坤\Tsc_Omron_CP os测试\bin\Debug\Tsc_OS_Test.exe.config
+D:\vs林坤\Tsc_Omron_CP os测试\bin\Debug\Tsc_OS_Test.exe
+D:\vs林坤\Tsc_Omron_CP os测试\bin\Debug\Tsc_OS_Test.pdb
+D:\vs林坤\Tsc_Omron_CP os测试\bin\Debug\EntityFramework.dll
+D:\vs林坤\Tsc_Omron_CP os测试\bin\Debug\EntityFramework.SqlServer.dll
+D:\vs林坤\Tsc_Omron_CP os测试\bin\Debug\HslCommunication.dll
+D:\vs林坤\Tsc_Omron_CP os测试\bin\Debug\Newtonsoft.Json.dll
+D:\vs林坤\Tsc_Omron_CP os测试\bin\Debug\System.Data.SQLite.dll
+D:\vs林坤\Tsc_Omron_CP os测试\bin\Debug\System.Data.SQLite.EF6.dll
+D:\vs林坤\Tsc_Omron_CP os测试\bin\Debug\System.Data.SQLite.Linq.dll
+D:\vs林坤\Tsc_Omron_CP os测试\bin\Debug\EntityFramework.xml
+D:\vs林坤\Tsc_Omron_CP os测试\bin\Debug\EntityFramework.SqlServer.xml
+D:\vs林坤\Tsc_Omron_CP os测试\bin\Debug\HslCommunication.xml
+D:\vs林坤\Tsc_Omron_CP os测试\bin\Debug\Newtonsoft.Json.xml
+D:\vs林坤\Tsc_Omron_CP os测试\bin\Debug\System.Data.SQLite.xml
+D:\vs林坤\Tsc_Omron_CP os测试\obj\Debug\Tsc_OS_Test.csprojAssemblyReference.cache
+D:\vs林坤\Tsc_Omron_CP os测试\obj\Debug\Tsc_OS_Test.Form1.resources
+D:\vs林坤\Tsc_Omron_CP os测试\obj\Debug\Tsc_OS_Test.Properties.Resources.resources
+D:\vs林坤\Tsc_Omron_CP os测试\obj\Debug\Tsc_OS_Test.csproj.GenerateResource.cache
+D:\vs林坤\Tsc_Omron_CP os测试\obj\Debug\Tsc_OS_Test.csproj.CoreCompileInputs.cache
+D:\vs林坤\Tsc_Omron_CP os测试\obj\Debug\Tsc_OS_Test.csproj.CopyComplete
+D:\vs林坤\Tsc_Omron_CP os测试\obj\Debug\Tsc_OS_Test.exe
+D:\vs林坤\Tsc_Omron_CP os测试\obj\Debug\Tsc_OS_Test.pdb
+C:\Users\xianjuyao\Desktop\Tsc_Omron_CP os测试\bin\Debug\Tsc_OS_Test.exe.config
+C:\Users\xianjuyao\Desktop\Tsc_Omron_CP os测试\bin\Debug\Tsc_OS_Test.exe
+C:\Users\xianjuyao\Desktop\Tsc_Omron_CP os测试\bin\Debug\Tsc_OS_Test.pdb
+C:\Users\xianjuyao\Desktop\Tsc_Omron_CP os测试\bin\Debug\EntityFramework.dll
+C:\Users\xianjuyao\Desktop\Tsc_Omron_CP os测试\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\xianjuyao\Desktop\Tsc_Omron_CP os测试\bin\Debug\HslCommunication.dll
+C:\Users\xianjuyao\Desktop\Tsc_Omron_CP os测试\bin\Debug\Newtonsoft.Json.dll
+C:\Users\xianjuyao\Desktop\Tsc_Omron_CP os测试\bin\Debug\System.Data.SQLite.dll
+C:\Users\xianjuyao\Desktop\Tsc_Omron_CP os测试\bin\Debug\System.Data.SQLite.EF6.dll
+C:\Users\xianjuyao\Desktop\Tsc_Omron_CP os测试\bin\Debug\System.Data.SQLite.Linq.dll
+C:\Users\xianjuyao\Desktop\Tsc_Omron_CP os测试\bin\Debug\EntityFramework.xml
+C:\Users\xianjuyao\Desktop\Tsc_Omron_CP os测试\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\xianjuyao\Desktop\Tsc_Omron_CP os测试\bin\Debug\HslCommunication.xml
+C:\Users\xianjuyao\Desktop\Tsc_Omron_CP os测试\bin\Debug\Newtonsoft.Json.xml
+C:\Users\xianjuyao\Desktop\Tsc_Omron_CP os测试\bin\Debug\System.Data.SQLite.xml
+C:\Users\xianjuyao\Desktop\Tsc_Omron_CP os测试\obj\Debug\Tsc_OS_Test.csproj.AssemblyReference.cache
+C:\Users\xianjuyao\Desktop\Tsc_Omron_CP os测试\obj\Debug\Tsc_OS_Test.Form1.resources
+C:\Users\xianjuyao\Desktop\Tsc_Omron_CP os测试\obj\Debug\Tsc_OS_Test.Properties.Resources.resources
+C:\Users\xianjuyao\Desktop\Tsc_Omron_CP os测试\obj\Debug\Tsc_OS_Test.csproj.GenerateResource.cache
+C:\Users\xianjuyao\Desktop\Tsc_Omron_CP os测试\obj\Debug\Tsc_OS_Test.csproj.CoreCompileInputs.cache
+C:\Users\xianjuyao\Desktop\Tsc_Omron_CP os测试\obj\Debug\Tsc_OS_T.1C214A6F.Up2Date
+C:\Users\xianjuyao\Desktop\Tsc_Omron_CP os测试\obj\Debug\Tsc_OS_Test.exe
+C:\Users\xianjuyao\Desktop\Tsc_Omron_CP os测试\obj\Debug\Tsc_OS_Test.pdb
+C:\Users\Administrator\Desktop\update\Tsc_Omron_CP os测试\bin\Debug\Tsc_OS_Test.exe.config
+C:\Users\Administrator\Desktop\update\Tsc_Omron_CP os测试\bin\Debug\Tsc_OS_Test.exe
+C:\Users\Administrator\Desktop\update\Tsc_Omron_CP os测试\bin\Debug\Tsc_OS_Test.pdb
+C:\Users\Administrator\Desktop\update\Tsc_Omron_CP os测试\bin\Debug\EntityFramework.dll
+C:\Users\Administrator\Desktop\update\Tsc_Omron_CP os测试\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\Administrator\Desktop\update\Tsc_Omron_CP os测试\bin\Debug\HslCommunication.dll
+C:\Users\Administrator\Desktop\update\Tsc_Omron_CP os测试\bin\Debug\Newtonsoft.Json.dll
+C:\Users\Administrator\Desktop\update\Tsc_Omron_CP os测试\bin\Debug\System.Data.SQLite.dll
+C:\Users\Administrator\Desktop\update\Tsc_Omron_CP os测试\bin\Debug\System.Data.SQLite.EF6.dll
+C:\Users\Administrator\Desktop\update\Tsc_Omron_CP os测试\bin\Debug\System.Data.SQLite.Linq.dll
+C:\Users\Administrator\Desktop\update\Tsc_Omron_CP os测试\bin\Debug\EntityFramework.xml
+C:\Users\Administrator\Desktop\update\Tsc_Omron_CP os测试\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\Administrator\Desktop\update\Tsc_Omron_CP os测试\bin\Debug\HslCommunication.xml
+C:\Users\Administrator\Desktop\update\Tsc_Omron_CP os测试\bin\Debug\Newtonsoft.Json.xml
+C:\Users\Administrator\Desktop\update\Tsc_Omron_CP os测试\bin\Debug\System.Data.SQLite.xml
+C:\Users\Administrator\Desktop\update\Tsc_Omron_CP os测试\obj\Debug\Tsc_OS_Test.Form1.resources
+C:\Users\Administrator\Desktop\update\Tsc_Omron_CP os测试\obj\Debug\Tsc_OS_Test.Properties.Resources.resources
+C:\Users\Administrator\Desktop\update\Tsc_Omron_CP os测试\obj\Debug\Tsc_OS_Test.csproj.GenerateResource.cache
+C:\Users\Administrator\Desktop\update\Tsc_Omron_CP os测试\obj\Debug\Tsc_OS_Test.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\Desktop\update\Tsc_Omron_CP os测试\obj\Debug\Tsc_OS_Test.csproj.CopyComplete
+C:\Users\Administrator\Desktop\update\Tsc_Omron_CP os测试\obj\Debug\Tsc_OS_Test.exe
+C:\Users\Administrator\Desktop\update\Tsc_Omron_CP os测试\obj\Debug\Tsc_OS_Test.pdb
+D:\vs林坤\最新的tsc-sfc程序\Tsc_Omron_CP os测试\bin\Debug\Tsc_OS_Test.exe.config
+D:\vs林坤\最新的tsc-sfc程序\Tsc_Omron_CP os测试\bin\Debug\Tsc_OS_Test.exe
+D:\vs林坤\最新的tsc-sfc程序\Tsc_Omron_CP os测试\bin\Debug\Tsc_OS_Test.pdb
+D:\vs林坤\最新的tsc-sfc程序\Tsc_Omron_CP os测试\bin\Debug\EntityFramework.dll
+D:\vs林坤\最新的tsc-sfc程序\Tsc_Omron_CP os测试\bin\Debug\EntityFramework.SqlServer.dll
+D:\vs林坤\最新的tsc-sfc程序\Tsc_Omron_CP os测试\bin\Debug\HslCommunication.dll
+D:\vs林坤\最新的tsc-sfc程序\Tsc_Omron_CP os测试\bin\Debug\Newtonsoft.Json.dll
+D:\vs林坤\最新的tsc-sfc程序\Tsc_Omron_CP os测试\bin\Debug\System.Data.SQLite.dll
+D:\vs林坤\最新的tsc-sfc程序\Tsc_Omron_CP os测试\bin\Debug\System.Data.SQLite.EF6.dll
+D:\vs林坤\最新的tsc-sfc程序\Tsc_Omron_CP os测试\bin\Debug\System.Data.SQLite.Linq.dll
+D:\vs林坤\最新的tsc-sfc程序\Tsc_Omron_CP os测试\bin\Debug\EntityFramework.xml
+D:\vs林坤\最新的tsc-sfc程序\Tsc_Omron_CP os测试\bin\Debug\EntityFramework.SqlServer.xml
+D:\vs林坤\最新的tsc-sfc程序\Tsc_Omron_CP os测试\bin\Debug\HslCommunication.xml
+D:\vs林坤\最新的tsc-sfc程序\Tsc_Omron_CP os测试\bin\Debug\Newtonsoft.Json.xml
+D:\vs林坤\最新的tsc-sfc程序\Tsc_Omron_CP os测试\bin\Debug\System.Data.SQLite.xml
+D:\vs林坤\最新的tsc-sfc程序\Tsc_Omron_CP os测试\obj\Debug\Tsc_OS_Test.csprojAssemblyReference.cache
+D:\vs林坤\最新的tsc-sfc程序\Tsc_Omron_CP os测试\obj\Debug\Tsc_OS_Test.Form1.resources
+D:\vs林坤\最新的tsc-sfc程序\Tsc_Omron_CP os测试\obj\Debug\Tsc_OS_Test.Properties.Resources.resources
+D:\vs林坤\最新的tsc-sfc程序\Tsc_Omron_CP os测试\obj\Debug\Tsc_OS_Test.csproj.GenerateResource.cache
+D:\vs林坤\最新的tsc-sfc程序\Tsc_Omron_CP os测试\obj\Debug\Tsc_OS_Test.csproj.CoreCompileInputs.cache
+D:\vs林坤\最新的tsc-sfc程序\Tsc_Omron_CP os测试\obj\Debug\Tsc_OS_Test.csproj.CopyComplete
+D:\vs林坤\最新的tsc-sfc程序\Tsc_Omron_CP os测试\obj\Debug\Tsc_OS_Test.exe
+D:\vs林坤\最新的tsc-sfc程序\Tsc_Omron_CP os测试\obj\Debug\Tsc_OS_Test.pdb
+D:\vs林坤\最新的tsc-sfc程序\tsc-sfc最新的 j0528641\Tsc_Omron_CP os测试\bin\Debug\Tsc_OS_Test.exe.config
+D:\vs林坤\最新的tsc-sfc程序\tsc-sfc最新的 j0528641\Tsc_Omron_CP os测试\bin\Debug\Tsc_OS_Test.exe
+D:\vs林坤\最新的tsc-sfc程序\tsc-sfc最新的 j0528641\Tsc_Omron_CP os测试\bin\Debug\Tsc_OS_Test.pdb
+D:\vs林坤\最新的tsc-sfc程序\tsc-sfc最新的 j0528641\Tsc_Omron_CP os测试\bin\Debug\EntityFramework.dll
+D:\vs林坤\最新的tsc-sfc程序\tsc-sfc最新的 j0528641\Tsc_Omron_CP os测试\bin\Debug\EntityFramework.SqlServer.dll
+D:\vs林坤\最新的tsc-sfc程序\tsc-sfc最新的 j0528641\Tsc_Omron_CP os测试\bin\Debug\HslCommunication.dll
+D:\vs林坤\最新的tsc-sfc程序\tsc-sfc最新的 j0528641\Tsc_Omron_CP os测试\bin\Debug\Newtonsoft.Json.dll
+D:\vs林坤\最新的tsc-sfc程序\tsc-sfc最新的 j0528641\Tsc_Omron_CP os测试\bin\Debug\System.Data.SQLite.dll
+D:\vs林坤\最新的tsc-sfc程序\tsc-sfc最新的 j0528641\Tsc_Omron_CP os测试\bin\Debug\System.Data.SQLite.EF6.dll
+D:\vs林坤\最新的tsc-sfc程序\tsc-sfc最新的 j0528641\Tsc_Omron_CP os测试\bin\Debug\System.Data.SQLite.Linq.dll
+D:\vs林坤\最新的tsc-sfc程序\tsc-sfc最新的 j0528641\Tsc_Omron_CP os测试\bin\Debug\EntityFramework.xml
+D:\vs林坤\最新的tsc-sfc程序\tsc-sfc最新的 j0528641\Tsc_Omron_CP os测试\bin\Debug\EntityFramework.SqlServer.xml
+D:\vs林坤\最新的tsc-sfc程序\tsc-sfc最新的 j0528641\Tsc_Omron_CP os测试\bin\Debug\HslCommunication.xml
+D:\vs林坤\最新的tsc-sfc程序\tsc-sfc最新的 j0528641\Tsc_Omron_CP os测试\bin\Debug\Newtonsoft.Json.xml
+D:\vs林坤\最新的tsc-sfc程序\tsc-sfc最新的 j0528641\Tsc_Omron_CP os测试\bin\Debug\System.Data.SQLite.xml
+D:\vs林坤\最新的tsc-sfc程序\tsc-sfc最新的 j0528641\Tsc_Omron_CP os测试\obj\Debug\Tsc_OS_Test.Form1.resources
+D:\vs林坤\最新的tsc-sfc程序\tsc-sfc最新的 j0528641\Tsc_Omron_CP os测试\obj\Debug\Tsc_OS_Test.Properties.Resources.resources
+D:\vs林坤\最新的tsc-sfc程序\tsc-sfc最新的 j0528641\Tsc_Omron_CP os测试\obj\Debug\Tsc_OS_Test.csproj.GenerateResource.cache
+D:\vs林坤\最新的tsc-sfc程序\tsc-sfc最新的 j0528641\Tsc_Omron_CP os测试\obj\Debug\Tsc_OS_Test.csproj.CoreCompileInputs.cache
+D:\vs林坤\最新的tsc-sfc程序\tsc-sfc最新的 j0528641\Tsc_Omron_CP os测试\obj\Debug\Tsc_OS_Test.csproj.CopyComplete
+D:\vs林坤\最新的tsc-sfc程序\tsc-sfc最新的 j0528641\Tsc_Omron_CP os测试\obj\Debug\Tsc_OS_Test.exe
+D:\vs林坤\最新的tsc-sfc程序\tsc-sfc最新的 j0528641\Tsc_Omron_CP os测试\obj\Debug\Tsc_OS_Test.pdb
+D:\vs林坤\最新的tsc-sfc程序\tsc-sfc最新的 j0528641\Tsc_Omron_CP os测试\obj\Debug\Tsc_OS_Test.csprojAssemblyReference.cache
+C:\Users\小 啦叽\Desktop\j0528641\Tsc_Omron_CP os测试\bin\Debug\Tsc_OS_Test.exe.config
+C:\Users\小 啦叽\Desktop\j0528641\Tsc_Omron_CP os测试\bin\Debug\Tsc_OS_Test.exe
+C:\Users\小 啦叽\Desktop\j0528641\Tsc_Omron_CP os测试\bin\Debug\Tsc_OS_Test.pdb
+C:\Users\小 啦叽\Desktop\j0528641\Tsc_Omron_CP os测试\bin\Debug\EntityFramework.dll
+C:\Users\小 啦叽\Desktop\j0528641\Tsc_Omron_CP os测试\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\小 啦叽\Desktop\j0528641\Tsc_Omron_CP os测试\bin\Debug\HslCommunication.dll
+C:\Users\小 啦叽\Desktop\j0528641\Tsc_Omron_CP os测试\bin\Debug\Newtonsoft.Json.dll
+C:\Users\小 啦叽\Desktop\j0528641\Tsc_Omron_CP os测试\bin\Debug\System.Data.SQLite.dll
+C:\Users\小 啦叽\Desktop\j0528641\Tsc_Omron_CP os测试\bin\Debug\System.Data.SQLite.EF6.dll
+C:\Users\小 啦叽\Desktop\j0528641\Tsc_Omron_CP os测试\bin\Debug\System.Data.SQLite.Linq.dll
+C:\Users\小 啦叽\Desktop\j0528641\Tsc_Omron_CP os测试\bin\Debug\EntityFramework.xml
+C:\Users\小 啦叽\Desktop\j0528641\Tsc_Omron_CP os测试\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\小 啦叽\Desktop\j0528641\Tsc_Omron_CP os测试\bin\Debug\HslCommunication.xml
+C:\Users\小 啦叽\Desktop\j0528641\Tsc_Omron_CP os测试\bin\Debug\Newtonsoft.Json.xml
+C:\Users\小 啦叽\Desktop\j0528641\Tsc_Omron_CP os测试\bin\Debug\System.Data.SQLite.xml
+C:\Users\小 啦叽\Desktop\j0528641\Tsc_Omron_CP os测试\obj\Debug\Tsc_OS_Test.Form1.resources
+C:\Users\小 啦叽\Desktop\j0528641\Tsc_Omron_CP os测试\obj\Debug\Tsc_OS_Test.Properties.Resources.resources
+C:\Users\小 啦叽\Desktop\j0528641\Tsc_Omron_CP os测试\obj\Debug\Tsc_OS_Test.csproj.GenerateResource.cache
+C:\Users\小 啦叽\Desktop\j0528641\Tsc_Omron_CP os测试\obj\Debug\Tsc_OS_Test.csproj.CoreCompileInputs.cache
+C:\Users\小 啦叽\Desktop\j0528641\Tsc_Omron_CP os测试\obj\Debug\Tsc_OS_Test.csproj.CopyComplete
+C:\Users\小 啦叽\Desktop\j0528641\Tsc_Omron_CP os测试\obj\Debug\Tsc_OS_Test.exe
+C:\Users\小 啦叽\Desktop\j0528641\Tsc_Omron_CP os测试\obj\Debug\Tsc_OS_Test.pdb
+C:\Users\小 啦叽\Desktop\j0528641\Tsc_Omron_CP os测试\obj\Debug\Tsc_OS_Test.csproj.AssemblyReference.cache
+D:\vs林坤\J0528641 TSC\Tsc_Omron_CP os测试\bin\Debug\Tsc_OS_Test.exe.config
+D:\vs林坤\J0528641 TSC\Tsc_Omron_CP os测试\bin\Debug\Tsc_OS_Test.exe
+D:\vs林坤\J0528641 TSC\Tsc_Omron_CP os测试\bin\Debug\Tsc_OS_Test.pdb
+D:\vs林坤\J0528641 TSC\Tsc_Omron_CP os测试\bin\Debug\EntityFramework.dll
+D:\vs林坤\J0528641 TSC\Tsc_Omron_CP os测试\bin\Debug\EntityFramework.SqlServer.dll
+D:\vs林坤\J0528641 TSC\Tsc_Omron_CP os测试\bin\Debug\HslCommunication.dll
+D:\vs林坤\J0528641 TSC\Tsc_Omron_CP os测试\bin\Debug\Newtonsoft.Json.dll
+D:\vs林坤\J0528641 TSC\Tsc_Omron_CP os测试\bin\Debug\System.Data.SQLite.dll
+D:\vs林坤\J0528641 TSC\Tsc_Omron_CP os测试\bin\Debug\System.Data.SQLite.EF6.dll
+D:\vs林坤\J0528641 TSC\Tsc_Omron_CP os测试\bin\Debug\System.Data.SQLite.Linq.dll
+D:\vs林坤\J0528641 TSC\Tsc_Omron_CP os测试\bin\Debug\EntityFramework.xml
+D:\vs林坤\J0528641 TSC\Tsc_Omron_CP os测试\bin\Debug\EntityFramework.SqlServer.xml
+D:\vs林坤\J0528641 TSC\Tsc_Omron_CP os测试\bin\Debug\HslCommunication.xml
+D:\vs林坤\J0528641 TSC\Tsc_Omron_CP os测试\bin\Debug\Newtonsoft.Json.xml
+D:\vs林坤\J0528641 TSC\Tsc_Omron_CP os测试\bin\Debug\System.Data.SQLite.xml
+D:\vs林坤\J0528641 TSC\Tsc_Omron_CP os测试\obj\Debug\Tsc_OS_Test.Form1.resources
+D:\vs林坤\J0528641 TSC\Tsc_Omron_CP os测试\obj\Debug\Tsc_OS_Test.Properties.Resources.resources
+D:\vs林坤\J0528641 TSC\Tsc_Omron_CP os测试\obj\Debug\Tsc_OS_Test.csproj.GenerateResource.cache
+D:\vs林坤\J0528641 TSC\Tsc_Omron_CP os测试\obj\Debug\Tsc_OS_Test.csproj.CoreCompileInputs.cache
+D:\vs林坤\J0528641 TSC\Tsc_Omron_CP os测试\obj\Debug\Tsc_OS_Test.csproj.CopyComplete
+D:\vs林坤\J0528641 TSC\Tsc_Omron_CP os测试\obj\Debug\Tsc_OS_Test.exe
+D:\vs林坤\J0528641 TSC\Tsc_Omron_CP os测试\obj\Debug\Tsc_OS_Test.pdb
+D:\vs林坤\J0528641 TSC\Tsc_Omron_CP os测试\obj\Debug\Tsc_OS_Test.csprojAssemblyReference.cache
